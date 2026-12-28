@@ -16,5 +16,5 @@ Allow: /
 User-agent: YandexBot
 Allow: /
 
-Sitemap: https://referat.bolshoistore.site/sitemap.xml
-llms.txt: https://referat.bolshoistore.site/llms.txt
+Sitemap: https://referat.bolshoistore.ru/sitemap.xml
+llms.txt: https://referat.bolshoistore.ru/llms.txt
